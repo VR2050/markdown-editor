@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1400" viewBox="0 0 900 1400" fill="none">
+  <defs>
+    <linearGradient id="hair" x1="120" y1="180" x2="760" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF85CF"/>
+      <stop offset="1" stop-color="#A879FF"/>
+    </linearGradient>
+    <linearGradient id="dress" x1="280" y1="760" x2="640" y2="1300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#66E8FF"/>
+      <stop offset="1" stop-color="#5392FF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(470 260) rotate(90) scale(340 300)">
+      <stop stop-color="#FFD3F1" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#FFD3F1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="470" cy="260" rx="340" ry="300" fill="url(#glow)"/>
+
+  <path d="M214 520C202 396 260 278 374 216C486 156 620 178 704 270C782 356 792 500 732 622C680 730 614 768 566 804C518 840 488 900 478 972H352C346 898 320 850 268 804C214 756 174 664 214 520Z" fill="url(#hair)"/>
+  <path d="M312 598C312 508 372 450 452 450C532 450 592 508 592 598V662C592 752 532 810 452 810C372 810 312 752 312 662V598Z" fill="#FFDCEB"/>
+
+  <path d="M330 1068C346 920 420 844 452 844C484 844 558 920 574 1068L604 1272H300L330 1068Z" fill="url(#dress)"/>
+  <path d="M332 1060C372 1098 418 1118 452 1118C486 1118 532 1098 572 1060" stroke="#D8F8FF" stroke-width="16" stroke-linecap="round"/>
+
+  <circle cx="392" cy="620" r="26" fill="#6F5BFF"/>
+  <circle cx="510" cy="620" r="26" fill="#6F5BFF"/>
+  <circle cx="392" cy="620" r="10" fill="#fff"/>
+  <circle cx="510" cy="620" r="10" fill="#fff"/>
+  <path d="M396 714C426 738 478 738 508 714" stroke="#F18CB7" stroke-width="12" stroke-linecap="round"/>
+
+  <path d="M298 872C338 842 368 826 396 826" stroke="#FFD0EC" stroke-width="24" stroke-linecap="round"/>
+  <path d="M606 872C566 842 536 826 508 826" stroke="#FFD0EC" stroke-width="24" stroke-linecap="round"/>
+
+  <path d="M202 1220L282 1166L250 1288" fill="#9ADFFF" fill-opacity="0.75"/>
+  <path d="M738 1220L658 1166L690 1288" fill="#FF9FD9" fill-opacity="0.75"/>
+</svg>

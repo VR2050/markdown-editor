@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1400" viewBox="0 0 1000 1400" fill="none">
+  <defs>
+    <linearGradient id="hair" x1="220" y1="250" x2="760" y2="1030" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFB4E1"/>
+      <stop offset="1" stop-color="#FF6FC2"/>
+    </linearGradient>
+    <linearGradient id="hoodie" x1="300" y1="780" x2="620" y2="1280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD96C"/>
+      <stop offset="1" stop-color="#FFB63D"/>
+    </linearGradient>
+    <linearGradient id="guitar" x1="420" y1="860" x2="770" y2="1060" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2F3358"/>
+      <stop offset="1" stop-color="#1A1D36"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="520" cy="290" rx="310" ry="240" fill="#FFE3F4" fill-opacity="0.4"/>
+  <ellipse cx="840" cy="220" rx="100" ry="80" fill="#FFE26D" fill-opacity="0.5"/>
+
+  <path d="M282 588C244 458 294 322 406 250C536 168 704 206 780 324C850 432 840 560 756 678C696 764 632 806 588 840C544 874 516 928 506 988H390C382 912 350 872 300 834C254 800 220 714 282 588Z" fill="url(#hair)"/>
+
+  <path d="M352 604C352 520 418 454 500 454C582 454 648 520 648 604V674C648 758 582 824 500 824C418 824 352 758 352 674V604Z" fill="#FFE6F3"/>
+
+  <circle cx="448" cy="636" r="22" fill="#6A4A88"/>
+  <circle cx="552" cy="636" r="22" fill="#6A4A88"/>
+  <circle cx="448" cy="636" r="8" fill="#fff"/>
+  <circle cx="552" cy="636" r="8" fill="#fff"/>
+  <path d="M452 724C474 748 526 748 548 724" stroke="#E779A9" stroke-width="10" stroke-linecap="round"/>
+
+  <path d="M342 1064C362 914 438 842 500 842C562 842 638 914 658 1064L696 1288H304L342 1064Z" fill="url(#hoodie)"/>
+  <path d="M364 956C414 1004 470 1028 500 1028C530 1028 586 1004 636 956" stroke="#FFF3C4" stroke-width="14" stroke-linecap="round"/>
+
+  <rect x="458" y="886" width="338" height="146" rx="68" transform="rotate(-18 458 886)" fill="url(#guitar)"/>
+  <rect x="740" y="760" width="26" height="238" rx="13" transform="rotate(-18 740 760)" fill="#2D3050"/>
+  <circle cx="602" cy="946" r="36" fill="#F2C7FF" fill-opacity="0.4"/>
+  <circle cx="664" cy="918" r="24" fill="#F2C7FF" fill-opacity="0.3"/>
+
+  <path d="M232 1216L314 1168L286 1296" fill="#FF9CCE" fill-opacity="0.76"/>
+  <path d="M790 1232L714 1166L734 1302" fill="#FFE57A" fill-opacity="0.72"/>
+
+  <circle cx="150" cy="980" r="10" fill="#fff" fill-opacity="0.7"/>
+  <circle cx="890" cy="1040" r="8" fill="#fff" fill-opacity="0.65"/>
+  <circle cx="858" cy="590" r="7" fill="#fff" fill-opacity="0.6"/>
+</svg>

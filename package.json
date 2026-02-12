@@ -1,0 +1,31 @@
+{
+  "name": "markdown-editor-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build",
+    "tauri:build:win-exe": "tauri build --target x86_64-pc-windows-gnu --no-bundle",
+    "test:smoke": "sh -c 'cd src-tauri && cargo test --quiet && cd .. && npm run build'"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.0.0",
+    "@codemirror/autocomplete": "^6.15.0",
+    "@codemirror/commands": "^6.6.1",
+    "@codemirror/lang-markdown": "^6.2.5",
+    "@codemirror/state": "^6.4.1",
+    "@codemirror/view": "^6.26.3",
+    "@lezer/common": "^1.2.3",
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.0.0",
+    "@vitejs/plugin-vue": "^5.1.0",
+    "typescript": "^5.5.0",
+    "vite": "^5.4.0"
+  }
+}
